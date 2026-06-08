@@ -1,0 +1,110 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+
+# Python Cache & Build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+# Exception: Track bandit.db
+!data/bandit.db
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+*.code-workspace
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# Streamlit Cache & Secrets
+.streamlit/
+.streamlit/secrets.toml
+*.streamlit.app
+
+# Logs
+*.log
+logs/
+*.out
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*~
+.tmp/
+
+# OS Files
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Node.js (if frontend is added later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Jupyter Notebook (if added)
+.ipynb_checkpoints/
+*.ipynb
+
+# Credentials & Secrets
+.env
+.env.*.local
+secrets.json
+credentials.json
+config.local.json
+
+# Generated Reports
+reports/
+*.html
+!*.html  # Keep custom HTML files
